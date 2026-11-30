@@ -26,7 +26,7 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@astrojs/markdown-satteri": "^0.4.9",
-    "@biomejs/biome": "2.6.7",
+    "@biomejs/biome": "2.6.9",
     "@iconify-json/material-icon-theme": "^1.2.77",
     "@types/node": "^26.6.6",
     "beautiful-mermaid": "^1.1.3",
